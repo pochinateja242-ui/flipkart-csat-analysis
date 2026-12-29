@@ -27,5 +27,5 @@ Response delay and issue type contributed most to ranking performance. Start pro
 2. Place the CSV next to the notebook or set the `FLIPKART_CSV` environment variable to its path.
 3. Open `Flipkart_CSAT.ipynb` in Jupyter or Google Colab and run all cells with Python 3. The analysis code uses the Python standard library.
 
-The workbook-style notebook follows the sample ML submission's analytical sequence. The evaluation uses chronological training, validation and test periods. Survey content and identifiers stay out of the model inputs. The 10% queue size is an illustrative workload assumption.
+The notebook follows the sample ML submission's analytical sequence. The evaluation uses chronological training, validation and test periods. Survey content and identifiers stay out of the model inputs. The 10% queue size is an illustrative workload assumption.
 
